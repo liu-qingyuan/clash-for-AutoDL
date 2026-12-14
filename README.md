@@ -43,63 +43,6 @@
 
 <br>
 
-# 环境依赖与扩展工具
-
-在使用本项目的过程中，如果你需要使用 `claude code` 等工具进行辅助开发或调试，请参考以下指南进行安装：
-
-## Node.js 安装（必需）
-
-请前往 Node.js 官网下载安装包并根据系统提示完成安装：
-
-👉 [https://nodejs.org/zh-cn/download](https://nodejs.org/zh-cn/download)
-
-安装完成后，使用以下命令验证版本：
-
-```bash
-node -v
-npm -v
-```
-
-## claude code 安装（可选）
-
-将 npm 的源更换为由阿里维护的淘宝镜像：
-
-```bash
-npm config set registry https://registry.npmmirror.com
-```
-
-如果你需要使用 Anthropic 的 `claude code` CLI 工具，请使用以下命令全局安装：
-
-```bash
-npm install -g @anthropic-ai/claude-code
-```
-
-## Claude Code 快速使用
-
-本项目推荐使用 `ccu` 命令快速调用 Claude Code 进行开发辅助。
-
-### 功能特性:
-- 🚀 一键切换到 minimax-m2/glm 模型
-- 🔓 自动跳过权限检查模式
-- 💬 适用于代码审查、调试和开发辅助
-
-### 使用方法:
-```bash
-# 快速启动 Claude Code（使用 minimax-m2 /glm模型，跳过权限模式）
-ccu
-
-# 在项目根目录使用，Claude Code 会自动理解项目上下文
-```
-
-### 别名配置 (在 `~/.bashrc` 中):
-```bash
-alias ccu='ccm mm; IS_SANDBOX=1 claude --dangerously-skip-permissions'
-# 或者
-alias ccu='ccm glm; IS_SANDBOX=1 claude --dangerously-skip-permissions'
-```
-
-> **注意：** 使用 `ccu` 命令前，请确保已安装 `claude-code` 和 [`Claude Code Model Switcher (CCM)` 工具](https://github.com/foreveryh/claude-code-switch.git)。
-
 # 使用教程
 
 ## 下载项目
